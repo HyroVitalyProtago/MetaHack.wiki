@@ -1,7 +1,7 @@
 # How it should work
 
 Peers are discovered through a signalling server and connected through WebRTC.
-An contract is established between them as a list of slots (listened events).
+A contract is established between them as a list of slots.
 This way, only listened messages are sended between them.
 
 ## Web
