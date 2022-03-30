@@ -4,9 +4,6 @@ Peers are discovered through a signalling server and connected through WebRTC.
 A contract is established between them as a list of slots.
 This way, only listened messages are sended between them.
 
-TODO
-- Unified User Id between clients 
-
 ## Web
 
 ### Setup
