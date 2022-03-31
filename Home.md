@@ -1,8 +1,8 @@
 # How it should work
 
-Peers are discovered through a signalling server and connected through WebRTC.
-A contract is established between them as a list of slots.
-This way, only listened messages are sended between them.
+- Peers are discovered through a signalling server and connected through WebRTC.
+- A contract is established between them as a list of slots. This way, only listened messages are sended between them.
+- The contract evolve during the connection when listeners are added/removed through on/off calls.
 
 ## Web
 
@@ -66,6 +66,9 @@ public class MetaCube : MetaBehaviour {
   }
 }
 ```
+
+### WebXR export
+TODO
 
 ## Sinalling server
 
