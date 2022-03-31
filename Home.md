@@ -11,7 +11,23 @@
 By default, there is nothing to do, but you can configure the library by calling the init function before anything else from the lib
 ```javascript
 // signalling server address
-mh.init('phone-tracker.glitch.me');
+mh.init('metahack-meet.glitch.me');
+
+
+// TODO full config
+mh.init({
+  server: 'metahack-meet.glitch.me',
+  network: 'webrtc', // websocket, ...
+  serializer: 'json', // flatbuffers, ...
+  options: {
+    'iceServers': [
+      {"urls":"stun:stun.l.google.com:19302"},
+      {"urls":"stun:stun1.l.google.com:19302"},
+      {"urls":"stun:stun2.l.google.com:19302"},
+      {"urls":"stun:stun3.l.google.com:19302"},
+    ]
+  }
+});
 ```
 
 ### Signals/Slots
