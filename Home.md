@@ -3,6 +3,7 @@
 - Peers are discovered through a signalling server and connected through WebRTC.
 - A contract is established between them as a list of slots. This way, only listened messages are sended between them.
 - The contract evolve during the connection when listeners are added/removed through on/off calls.
+- Messages are initially serialized in JSON, but I recommand to use [flatbuffers](https://google.github.io/flatbuffers/) or at least [flexbuffers](https://google.github.io/flatbuffers/flexbuffers.html).
 
 ## Web
 
