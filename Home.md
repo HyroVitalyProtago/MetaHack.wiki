@@ -1,9 +1,10 @@
 # How it should work
 
 - Peers are discovered through a signalling server and connected through WebRTC.
-- A contract is established between them as a list of slots. This way, only listened messages are sended between them.
-- The contract evolve during the connection when listeners are added/removed through on/off calls.
-- Messages are initially serialized in JSON, but I recommand to use [flatbuffers](https://google.github.io/flatbuffers/) or at least [flexbuffers](https://google.github.io/flatbuffers/flexbuffers.html).
+- A contract is established between them as a list of slots. This way, only listened messages are sent between them.
+- The contract evolves during the connection when listeners are added/removed through on/off calls.
+- Messages are initially serialized in JSON, but I recommend using [flatbuffers](https://google.github.io/flatbuffers/) or at least [flexbuffers](https://google.github.io/flatbuffers/flexbuffers.html).
+- A default signalling server `metahack-meet.glitch.me` enables everyone to meet as a meta-multiplayer layer, but you can just remix it to create a meeting space for your app. For now, rooms (isolate groups inside a meeting space) aren't supported.
 
 ## Web
 
@@ -87,12 +88,12 @@ public class MetaCube : MetaBehaviour {
 ### WebXR export
 TODO
 
-## Sinalling server
+## Signalling server
 
 TODO: Federated signalling servers
 
 Here is the default node signalling server hosted on `phone-tracker.glitch.me`.
-You can create your own just by remixing the glitch app (equivalent to fork in git).
+You can create your own just by remixing the glitch app (equivalent to a fork in git).
 
 ```javascript
 const http = require("http");
